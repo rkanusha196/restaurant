@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<title>Responsive Sidebar Push Menu Demo</title>
+
+	<!-- Bootstrap core CSS -->
+	<!-- <link rel="stylesheet" href="assets/css/bootstrap-3.3.2.css"> -->
+	<link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.2/css/bootstrap.min.css">
+
+	<!-- Font Awesome (font icons) - http://goo.gl/XfBd3 -->
+	<link rel='stylesheet' href='http://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css'>
+
+	<!-- Custom style for this website -->
+	<link rel='stylesheet' href='assets/css/custom-style.css'>
+
+</head>
+<body>
+	<!-- #push_sidebar -->
+	<div id="push_sidebar">
+		<ul class="list-unstyled">
+			<li><a href="#"><i class="fa fa-home"></i> Home</a></li>
+			<li><a href="#"><i class="fa fa-envelope"></i> Email</a></li>
+			<li><a href="#"><i class="fa fa-dollar"></i> Dollar</a></li>
+			<li><a href="#"><i class="fa fa-question-circle"></i> FAQ</a></li>
+			<li><a href="#"><i class="fa fa-info-circle"></i> Info</a></li>
+			<li><a href="#"><i class="fa fa-comments"></i> Comments</a></li>
+		</ul>
+	</div>
+	<!-- /#push_sidebar -->
+
+	<!-- #wrapper -->
+	<div id="wrapper">
+		<!-- .container-fluid -->
+		<div class="container-fluid" style="border-bottom: 1px solid #eee; padding: 10px 20px 10px;">
+				<span class="nav_trigger"><i class="fa fa-navicon"></i></span>
+				<span style="font-size: 30px;">Responsive Sidebar Push Menu Demo</span>
+		</div>
+		<!-- .container-fluid -->
+
+		<!-- .container -->
+		<div class="container">
+			<div class="jquery-script-ads"><script type="text/javascript"><!--
+google_ad_client = "ca-pub-2783044520727903";
+/* jQuery_demo */
+google_ad_slot = "2780937993";
+google_ad_width = 728;
+google_ad_height = 90;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+</div>
+			
+
+		</div>
+		<!-- /.container -->
+	</div>
+	<!-- /#wrapper -->
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+
+
+	<script>
+		$(".nav_trigger").click(function() {
+			$("body").toggleClass("show_sidebar");
+			$(".nav_trigger .fa").toggleClass("fa-navicon fa-times"); // toggle 2 classes in Jquery: http://goo.gl/3uQAFJ - http://goo.gl/t6BQ9Q
+		});
+	</script>
+    <script type="text/javascript">
+
+
+
+</script>
+</body>
+</html>

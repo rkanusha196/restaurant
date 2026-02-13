@@ -1,0 +1,527 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700&display=swap');
+
+
+a {
+    text-decoration: none;
+}
+#topBtn i{
+    position: fixed;
+    bottom: 20px;
+    right: 40px;
+    background-color: #a90000;
+    color: white;
+    height: 50px;
+    width: 50px;
+    font-size: 23px;
+    text-align: center;
+    padding: 10px 10px;
+ 
+}
+/*---============ Topnavbar ===========--*/
+
+.scrolled{
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 999;
+    background-color: #ffffff;
+
+}
+
+.navbar-toggler .side-nav-open{
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    text-align: right;
+}
+
+.nav-social-icons {
+    padding: 30px 0px;
+}
+
+.nav-social-icons .bi {
+    margin-right: 10px;
+}
+
+.nav-social-icons .bi:hover {
+    color: #ee1d25;
+}
+
+.info {
+    margin-top: 15px;
+}
+
+.info .bi,
+a {
+    color: #666666;
+    font-size: 13px;
+    margin-right: 5px;
+    font-weight: 500;
+}
+
+.info a:hover {
+    color: #ee1d25;
+}
+
+.info .bi:hover a {
+    color: #ee1d25;
+}
+
+form {
+    position: relative;
+    margin: 10px 0px;
+}
+
+form .bi {
+    position: absolute;
+    top: 12%;
+    right: 7%;
+}
+
+.form-control {
+    background-color: #f1f2f9;
+}
+
+/*---============ navbar ===========--*/
+
+.navbar a {
+    color: #1c1c1c;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.navbar a:hover {
+    color: #ee1d25;
+}
+
+
+/*---============ banner ===========--*/
+.banner {
+    width: 100%;
+    overflow: hidden;
+}
+
+.banner-bottom img {
+    overflow: hidden;
+    width: 100%;
+    position: relative;
+}
+
+.d-width {
+    padding: 10px;
+}
+
+.img-text {
+    position: relative;
+}
+
+.text-1,
+.text-2,
+.text-3,
+.text-4,
+.text-5 {
+    position: absolute;
+}
+
+.img-text button {
+    border: none;
+    background-color: #a90000;
+    color: #ffffff;
+    font-size: 13px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-top: 8px;
+}
+
+.img-text button:hover {
+    background-color: #ee1d25;
+
+}
+
+.text-1 {
+    left: 50%;
+    top: 20%;
+    padding: 8px 25px;
+    /* width: 300px; */
+}
+
+.text-1 h2 {
+    font-size: 25px;
+    color: #1c1c1c;
+    font-weight: 700;
+}
+
+.text-1 p {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1c1c1c;
+}
+
+.text-2 {
+    left: 4%;
+    top: 11%;
+    /* width: 300px; */
+    padding: 5px 10px;
+}
+
+.text-2 span {
+    text-shadow: -1px -1px 0 #ffffff, 1px -1px 0 #fff, -1px 1px 0 #ffffff, 1px 1px 0 #ffffff;
+    color: #bb0101;
+    font-weight: 600;
+    font-style: italic;
+    font-family: "Dancing_Script variant0", Tofu;
+}
+
+.text-2 h3 {
+    text-shadow: -1px -1px 0 #ffffff, 1px -1px 0 #fff, -1px 1px 0 #ffffff, 1px 1px 0 #ffffff;
+    font-size: 28px;
+    font-weight: 700;
+    color: #1c1c1c;
+
+}
+
+.text-3 {
+    left: 10%;
+    top: 0%;
+    padding: 3px 10px;
+}
+
+.text-3 h3 {
+    text-shadow: -1px -1px 0 #ffffff, 1px -1px 0 #fff, -1px 1px 0 #ffffff, 1px 1px 0 #ffffff;
+    font-size: 25px;
+    font-weight: 700;
+    color: #1c1c1c;
+
+}
+
+.text-3 button {
+    float: right;
+}
+
+.text-4 {
+    left: 0%;
+    top: 0%;
+    padding: 3px 25px;
+}
+
+.text-4 h3 {
+    text-shadow: -1px -1px 0 #ffffff, 1px -1px 0 #fff, -1px 1px 0 #ffffff, 1px 1px 0 #ffffff;
+    font-size: 20px;
+    font-weight: 700;
+    color: #1c1c1c;
+}
+
+.text-5 {
+    left: 0%;
+    top: 0%;
+    padding: 3px 25px;
+}
+
+.text-5 h3 {
+    text-shadow: -1px -1px 0 #ffffff, 1px -1px 0 #fff, -1px 1px 0 #ffffff, 1px 1px 0 #ffffff;
+    font-size: 20px;
+    font-weight: 700;
+    color: #1c1c1c;
+}
+
+/*---=========== our products ==============--*/
+
+.products h1 {
+    font-style: italic;
+    font-family: "Dancing_Script variant0", Tofu;
+    color: #bb0101;
+    text-align: center;
+    font-size: 25px;
+    padding: 14px 0px;
+    margin-bottom: 0px;
+    font-weight: 600;
+}
+
+.products .card {
+    border: none;
+}
+
+.products .card img {
+    width: 150px;
+    margin: auto;
+}
+
+.products .card-head {
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    padding: 5px 70px;
+    margin: auto;
+    height: 15rem;
+}
+
+.d-width .card {
+    padding: 10px;
+}
+
+.card-body h2 {
+    color: #000000;
+    font-size: 20px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.card-body p {
+    color: #7a7979;
+    font-size: 13px;
+    padding: 5px 17px;
+}
+
+.card-body a {
+    text-decoration: underline !important;
+    color: #838383;
+    font-size: 15px;
+}
+
+.card-body a:hover {
+    color: #bb0101;
+
+}
+
+/*---=========== pasta stories ==============--*/
+.stories img {
+    width: 100%;
+    height: 600px;
+}
+
+
+/*---=========== pasta videos ==============--*/
+
+.video video {
+    width: 100%;
+    height: 350px;
+
+}
+
+.modal-header {
+    border: none;
+}
+
+.modal-header .btn-close {
+    margin-left: 24rem;
+}
+
+.modal-content {
+    padding: 20px 0px;
+}
+
+.video-p img {
+    position: relative;
+    width: 100%;
+    height: 400px;
+}
+
+.video-p {
+    position: relative;
+}
+
+.video i {
+    position: absolute;
+    bottom: 40%;
+    left: 45%;
+    font-size: 50px;
+}
+
+/*---=========== news letters ==============--*/
+
+.newsletter .form-control {
+    position: relative;
+    background-color: #fff;
+}
+
+.newsletter p {
+    font-size: 20px;
+    font-weight: 600;
+    font-style: italic;
+    font-family: "Dancing_Script variant0", Tofu;
+    text-align: right;
+    padding-top: 16px;
+
+}
+
+.btn-outline-success {
+    background-color: #a90000;
+    color: #fff;
+    padding: 6px 10px;
+    border: none;
+    position: absolute;
+    right: 2%;
+    top: 6%;
+    font-size: 14px;
+}
+
+.btn-outline-success:hover {
+    background-color: #ee1d25;
+
+}
+
+
+/*---=========== footer ==============--*/
+
+.footer span a{
+    font-size: 13px;
+    color: #000000;
+    font-weight: 400;
+    
+}
+.footer span a:hover{
+    color: #bb0101;
+   
+}
+.footer-social-icons a .bi:hover {
+    color: #bb0101;
+   
+}
+.footer-social-icons span{
+    font-size: 14px;
+    color: #000000;
+    font-weight: 400;
+}
+
+
+
+/*---=========== Media Quiries ==============--*/
+
+
+@media only screen and (max-width: 600px) {
+
+    .logo img {
+        position: absolute;
+        left: 2%;
+        top: 1%;
+    }
+
+    .navbar-collapse {
+        box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+        margin-top: 35px;
+        padding: 10px 30px;
+    }
+
+    .banner-bottom {
+        margin-top: 3rem;
+    }
+
+    .text-1 {
+        left: 28%;
+        top: 7%;
+        padding: 8px 4px;
+    }
+
+    .text-1 h2 {
+        font-size: 20px;
+        color: #1c1c1c;
+        font-weight: 700;
+    }
+
+    .stories img {
+        width: 100%;
+        padding: 10px 20px; 
+    }
+    .video img {
+        padding: 10px 20px; 
+    }
+    .newsletter p {
+        text-align: center
+    }
+
+}
+
+@media only screen and (max-width: 768px) {
+
+    .logo img {
+        position: absolute;
+        left: 6%;
+        top: 1%;
+    }
+
+    .navbar-collapse {
+        box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+        margin-top: 35px;
+        padding: 10px 30px;
+    }
+
+    .text-1 {
+        left: 25%;
+        top: 10%;
+        padding: 0px 20px;
+    }
+    .card-body h2 {
+       height: 45px;
+    }
+    .stories img {
+        width: 100%;
+        padding: 10px 20px; 
+    }
+    .video img {
+        padding: 10px 20px; 
+    }
+    .products .card-head {
+        padding: 5px 20px;
+        height: 15rem;
+      
+    }
+    .newsletter p {
+        text-align: center
+    }
+
+
+}
+
+@media only screen and (max-width: 992px) {
+
+    .logo img {
+        position: absolute;
+        left: 12%;
+        top: 1%;
+    }
+
+    .text-1 {
+        left: 25%;
+        top: 10%;
+        padding: 0px 20px;
+    }
+    .card-body h2 {
+        height: 45px;
+     }
+    .stories img {
+        width: 100%;
+        height: 400px;
+    }
+
+    .navbar-collapse {
+        box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+        margin-top: 35px;
+        padding: 10px 30px;
+    }
+    .products .card-head {
+        padding: 5px 20px;
+        height: 15rem;
+      
+    }
+
+
+}
+
+@media only screen and (max-width: 1024px) {
+
+    .banner-bottom {
+        margin-top: 3rem;
+    }
+
+    .text-1 h2 {
+        font-size: 20px;
+        color: #1c1c1c;
+        font-weight: 700;
+    }
+
+    .img-text button {
+        margin-top: 2px;
+    }
+
+}
